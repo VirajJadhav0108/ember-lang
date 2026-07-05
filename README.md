@@ -1,4 +1,4 @@
-# Ember 🔥
+# Ember 
 
 A lightweight programming language implemented from scratch in **C++17**, featuring both a **tree-walk interpreter** and a **stack-based bytecode virtual machine**. The project explores the complete language implementation pipeline—from lexical analysis and parsing to closures, bytecode generation, and virtual machine execution.
 
