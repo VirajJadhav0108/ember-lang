@@ -1,0 +1,21 @@
+# executables
+*.exe
+
+# object files
+*.o
+*.obj
+
+# libraries
+*.a
+*.lib
+
+# Visual Studio Code
+.vscode/
+
+# CMake
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# logs
+*.log
